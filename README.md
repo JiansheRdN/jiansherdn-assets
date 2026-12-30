@@ -1,2 +1,2 @@
 # jiansherdn-assets
-The Repo for JiansheRdN assets for reuse. 
+The repo for JiansheRdN assets. 
